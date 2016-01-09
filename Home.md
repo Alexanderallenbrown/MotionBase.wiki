@@ -18,4 +18,8 @@ You will be expected to create a comprehensive report on this wiki documenting t
 * Microcontroller code
 * PC/Interface code
 
-And any other electronic information that you generate between now and the end of the semester. If you do not upload your work to this repository and document it on the Wiki page, it will not be graded.
+And any other electronic information that you generate between now and the end of the semester. If you do not upload your work to this repository and document it on the Wiki page, it will not be graded. A quick note on mechanical drawings and solid models: You will need to create solid models of your motion platform design, but these should be **documented** on the Wiki page. That means that drawings, screenshots, etc. should be added to the page with explanations for each part or assembly you draw (within reason).
+
+## Getting Started
+
+This may seem like a daunting task, but if you complete the KEEN self-study Module on Systems Thinking, tackle the assigned readings (you may not ALL need to read ALL of them), and start the motor selection task, things will start to fall into place quickly. What motors and motor drivers are available? Well... lots! But my favorite source is www.robotmarketplace.com , which has a huge selection of very powerful motors and motor amplifiers. 
