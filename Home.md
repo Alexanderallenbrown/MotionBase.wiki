@@ -23,3 +23,10 @@ And any other electronic information that you generate between now and the end o
 ## Getting Started
 
 This may seem like a daunting task, but if you complete the KEEN self-study Module on Systems Thinking, tackle the assigned readings (you may not ALL need to read ALL of them), and start the motor selection task, things will start to fall into place quickly. What motors and motor drivers are available? Well... lots! But my favorite source is www.robotmarketplace.com , which has a huge selection of very powerful motors and motor amplifiers. In addition, you may want to (as a team) think about whether you'd like to build one or more scale models of the platform before the final design is built. Some inspiration can be found here: http://www.instructables.com/id/Arduino-controlled-Rotary-Stewart-Platform/ . If you choose to go down this route, you can use the scale model for much of the development of your motion washout algorithms and PC interface.
+
+Here are some questions you should try to answer as a group:
+
+* Will using a 6-DOF design and piggybacking off of software such as the Arduino motion platform's controller provide you with an advantage in making time to work on motion washout?
+* are these time-savings in writing your own motion platform kinematics solver outweighed by the cost of a 6-DOF system? For instance, the reason to use someone else's kinematics library might be that solving the forward kinematics for a stewart platform is HARD. If you use a 3-DOF platform design (roll, pitch, yaw), then the kinematics are directly available by setting those three axes. See this design for an example:
+
+[![3DOF sim](http://img.youtube.com/vi/bLQM-arAxdg/0.jpg)](http://www.youtube.com/watch?v=bLQM-arAxdg)
