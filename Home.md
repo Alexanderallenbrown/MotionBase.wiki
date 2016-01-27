@@ -34,4 +34,6 @@ Here are some questions you should try to answer as a group:
 More info on this design is [here.](https://www.carthrottle.com/post/the-racingcube-is-the-worlds-first-affordable-motion-simulator/)
 
 
-$$ e^{i\theta}=\cos\theta + i \sin\theta$$
+Here is the only way I've found to render equations on the wiki... Write your equation using MathURL.com and then paste the short link as an image reference.
+
+![eqn](http://mathurl.com/5euwuy.png)
