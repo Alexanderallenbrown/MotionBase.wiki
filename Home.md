@@ -37,3 +37,5 @@ More info on this design is [here.](https://www.carthrottle.com/post/the-racingc
 Here is the only way I've found to render equations on the wiki... Write your equation using MathURL.com and then paste the short link as an image reference.
 
 ![eqn](http://mathurl.com/5euwuy.png)
+
+Then, if you actually go to that link in your browser, you have the option to edit the equation.
