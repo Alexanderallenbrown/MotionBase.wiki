@@ -32,3 +32,6 @@ Here are some questions you should try to answer as a group:
 [![3DOF sim](http://img.youtube.com/vi/bLQM-arAxdg/0.jpg)](http://www.youtube.com/watch?v=bLQM-arAxdg)
 
 More info on this design is [here.](https://www.carthrottle.com/post/the-racingcube-is-the-worlds-first-affordable-motion-simulator/)
+
+
+$$ e^{i\theta}=\cos\theta + i \sin\theta$$
