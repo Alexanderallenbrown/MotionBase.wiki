@@ -40,6 +40,6 @@ Here is the only way I've found to render equations on the wiki... Write your eq
 
 Then, if you actually go to that link in your browser, you have the option to edit the equation.
 
-![JENFSJDDN](Rear_DMJ.JPG)
+![JENFSJDDN](https://github.com/Alexanderallenbrown/MotionBase/wiki/Rear_DMJ.JPG)
 
 https://github.com/Alexanderallenbrown/MotionBase/wiki/Rear_DMJ.JPG
