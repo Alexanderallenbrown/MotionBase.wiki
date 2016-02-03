@@ -3,10 +3,12 @@
 ## 3-DOF
 
   A 3-DOF motion base rotates about the x, y, and z axes (roll, pitch, and yaw).  Tilting the motion base uses the effect of gravity to simulate the sensation of acceleration.  A 3-DOF platform requires three actuators and servomotors, and tilt is generally limited to a 45-degree angle.  Therefore, the maximum sensation of acceleration felt by a person in the simulator would be 0.707g.
+![](http://image.ec21.com/image/datsunzcr/oimg_GC03891757_CA03891763/3_DOF_Motion_Base_-_2000_Lbs.jpg)
 
 ## 6-DOF
 
   A 6-DOF motion base rotates about the three axes and moves laterally along each one.  The lateral movement gives the motion base the ability to produce additional acceleration, and high frequency accelerations are simulated more accurately by lateral displacements, but the motion base is still limited by the lateral space available for movement.  A 6-DOF platform requires six actuators and six servomotors, which are generally placed in a hexagonal arrangement.  6-DOF simulators are more complex than 3-DOF simulators and require washout algorithms in order to calculate the desired forces to be created by the motion base.  It is important to account for the limited human perception of movement. As referenced by [Hannson et al.](http://publications.lib.chalmers.se/records/fulltext/202678/202678.pdf), the mean threshold for human linear acceleration detection was found to be 0.063 m/s^2 in the x-axis and 0.057 m/s^2 in the y-axis; rotational velocities up 6.3◦/s go unnoticed by humans in a motion simulator environment.
+![](http://www.ckas.com.au/includes/template/uploads/W25%20Mid%20Res%20Cleared(1).jpg)
 
 ## Experiment: 3-DOF vs. 6-DOF Race
 
