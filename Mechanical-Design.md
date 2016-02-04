@@ -8,10 +8,10 @@ A first iteration of the mechanical design was completed in Autodesk Inventor in
 
 
 
-                                    | Parameter     |Value          | Unit      |
-                                    | :-----------: |:-------------:| :--------:|
-                                    | Ix            | 53400         | lbm*in^2  |
-                                    | Iy            | 120800        | lbm*in^2  |
-                                    | Iz            | 138400        | lbm*in^2  |
-                                    | Mass          | 340           | lbm       |
+| Parameter     |Value          | Unit      |
+| :-----------: |:-------------:| :--------:|
+| Ix            | 53400         | lbm*in^2  |
+| Iy            | 120800        | lbm*in^2  |
+| Iz            | 138400        | lbm*in^2  |
+| Mass          | 340           | lbm       |
 
