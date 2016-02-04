@@ -1,6 +1,6 @@
 ##  Very Rough First Design
 
-A first iteration of the mechanical design was completed in Autodesk Inventor in order to estimate various parameters of the motion base. This includes estimations of moments of inertia, overall weight, and a general size estimate. 
+A first iteration of the mechanical design was completed in Autodesk Inventor in order to estimate various parameters of the motion base. This includes estimations of moments of inertia, overall weight, and a general size estimate. Parameters determined using this approach are shown below, and include a 95th percentile (6'2", 250 lbs) male seated in the motion base. 
 
 ![First Iteration Model: Front View](https://github.com/Alexanderallenbrown/MotionBase/wiki/Front_DMJ.JPG)
 
