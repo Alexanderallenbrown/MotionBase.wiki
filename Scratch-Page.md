@@ -22,6 +22,6 @@ By the way, I (aab) made the above figure in Inkscape, stored it in the figures/
 * we can calculate the distance between O and P (the leg lengths from Andy's file)
 * we can calculate the position of Q (the connection between the motor arm and the connecting rod) in 3D space for a given angle
 
-Using this, let's find out how to calculate that angle!
+Using this, let's find out how to calculate that angle! Given a vector r(p/o), and knowing |r(q/o)| and |r(p/q|, can we find an angle theta between 0 and 90 degrees that satisfies the kinematic chain?
 
 
