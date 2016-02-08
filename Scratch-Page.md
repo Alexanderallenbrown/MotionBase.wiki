@@ -16,4 +16,12 @@ Andy has a pretty good function for this, but it makes some assumptions that are
 
 ![motor](https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/master/figures/motor_angles.png)
 
+By the way, I (aab) made the above figure in Inkscape, stored it in the figures/ directory of the repository, and then pushed. Now, I can just link to a picture on our own repository instead of using Imgur. Anyway, here's the deal.
+
+* we know that the lengths of the connecting rod and motor are constant
+* we can calculate the distance between O and P (the leg lengths from Andy's file)
+* we can calculate the position of Q (the connection between the motor arm and the connecting rod) in 3D space for a given angle
+
+Using this, let's find out how to calculate that angle!
+
 
