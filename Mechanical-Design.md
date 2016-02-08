@@ -17,6 +17,8 @@ A first iteration of the mechanical design was completed in Autodesk Inventor in
 
 ## Looking at Other Driving Simulators:
 
-[VTI's Simulators](http://www.vti.se/en/research-areas/vehicle-technology/vtis-driving-simulators/)
+[VTI Simulators](http://www.vti.se/en/research-areas/vehicle-technology/vtis-driving-simulators/)
 ![](http://i.imgur.com/IryBCkZ.jpg)
 
+[Chapron Simulators](http://car-d.fr/publications/Chapron.pdf)
+![](http://i.imgur.com/EDcjZRd.jpg)
