@@ -15,3 +15,8 @@ A first iteration of the mechanical design was completed in Autodesk Inventor in
 | Iz            | 138400        | lbm*in^2  |
 | Mass          | 340           | lbm       |
 
+## Looking at Other Driving Simulators:
+
+# [VTI's Simulators](http://www.vti.se/en/research-areas/vehicle-technology/vtis-driving-simulators/)
+![](http://imgur.com/lqMlfAC)
+
