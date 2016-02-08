@@ -22,3 +22,4 @@ A first iteration of the mechanical design was completed in Autodesk Inventor in
 
 [Chapron Simulators](http://car-d.fr/publications/Chapron.pdf)
 ![](http://i.imgur.com/EDcjZRd.jpg)
+![](http://i.imgur.com/EYe1w5I.jpg)
