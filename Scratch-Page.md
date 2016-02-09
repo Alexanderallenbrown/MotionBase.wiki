@@ -24,4 +24,5 @@ By the way, I (aab) made the above figure in Inkscape, stored it in the figures/
 
 Using this, let's find out how to calculate that angle! Given a vector r(p/o), and knowing |r(q/o)| and |r(p/q|, can we find an angle theta between 0 and 90 degrees that satisfies the kinematic chain?
 
+See this for some ideas: [here](https://github.com/ThomasKNR/RotaryStewartPlatform/blob/master/src_arduino_code/platform.ino)
 
