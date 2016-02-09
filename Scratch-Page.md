@@ -26,3 +26,4 @@ Using this, let's find out how to calculate that angle! Given a vector r(p/o), a
 
 See this for some ideas: [here](https://github.com/ThomasKNR/RotaryStewartPlatform/blob/master/src_arduino_code/platform.ino)
 
+**hint**: you can't do this in closed form. You'll have to use some sort of "optimizer" to calculate the length of the vector between the motor arm and the platform for each motor, and decide whether to make the motor angle larger or smaller based on the difference between the connecting rod length and this distance. The link above uses this algorithm in the get_Alpha() function. I (AAB) can help with this if needed... I spent much of this evening writing this algorithm up in Python, and it works, but I want you guys to give it a shot on your own.
