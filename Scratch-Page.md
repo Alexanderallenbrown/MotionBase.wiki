@@ -10,6 +10,8 @@
 
 [Motor choosing](http://motionsim.freeforums.net/thread/21/choosing-motors)
 
+[That guy's motors](http://www.automationdirect.com/adc/Shopping/Catalog/Motors/AC_Motors_-_General_Purpose_and_Inverter_Duty_(0.25_-_300HP)/AC_Motors-General_Purpose,_Rolled_Steel,_IronHorse_(0.33_-_2HP)/3-Phase_Motors,_56C_(0.33_-_2HP)/MTR-P75-3BD18)
+
 ## Getting motor angles from leg lengths
 
 Andy has a pretty good function for this, but it makes some assumptions that aren't great. We need to be able to say, for a given leg length on the motion platform, what angle the motor will need to go to. We cannot assume that the motor arm and the connecting rod (going to the platform) are always in-plane. The setup might look something like this:
