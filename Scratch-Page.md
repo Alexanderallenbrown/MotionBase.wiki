@@ -14,6 +14,8 @@
 
 [That guy's inverters](https://www.driveswarehouse.com/p-2525-wj200-007sf.aspx)
 
+[Thanos's Gearbox](http://www.automationdirect.com/adc/Shopping/Catalog/Power_Transmission_(Mechanical)/Aluminum_Worm_Gearboxes_(Speed_Reducers)/WGA-50M-080-H1)
+
 ## Getting motor angles from leg lengths
 
 Andy has a pretty good function for this, but it makes some assumptions that aren't great. We need to be able to say, for a given leg length on the motion platform, what angle the motor will need to go to. We cannot assume that the motor arm and the connecting rod (going to the platform) are always in-plane. The setup might look something like this:
