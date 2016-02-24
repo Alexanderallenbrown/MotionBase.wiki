@@ -35,3 +35,8 @@ For the second iteration, it was important to implement a design that would be c
 ![](https://github.com/Alexanderallenbrown/MotionBase/blob/master/figures/MotionBase1.jpg)
 
 ![](https://github.com/Alexanderallenbrown/MotionBase/blob/master/figures/MotionBase2.jpg)
+
+
+In future iterations, the steering wheel and support system for monitors (possibly 3 monitor setup) will be included. 
+
+One current concern is with the motor setup. Currently, the motors and gearboxes are basically free-floating. These should be mounted onto something solid, perhaps a frame of sorts. For now, this will allow us to get a sense of how much space the motion simulator will take up and whether there are any improvements that can be made to the design to save on space or be more advantageous in some way. 
