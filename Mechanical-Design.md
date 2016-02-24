@@ -32,3 +32,6 @@ A first iteration of the mechanical design was completed in Autodesk Inventor in
 
 For the second iteration, it was important to implement a design that would be closely followed when components are finally purchased. Much of the design portion was based off of a design found on Youtube, [here](https://www.youtube.com/watch?v=Z84mFYEQy-E). Below you will find renderings of the current inventor model. 
 
+![](https://github.com/Alexanderallenbrown/MotionBase/blob/master/figures/MotionBase1.jpg)
+
+![](https://github.com/Alexanderallenbrown/MotionBase/blob/master/figures/MotionBase2.jpg)
