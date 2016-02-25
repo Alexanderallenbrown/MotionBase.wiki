@@ -13,3 +13,11 @@ High pass filters are extremely important to a properly functioning motion simul
 The physical limits of the platform are more imposing in motions directions than in others. Take surge or yaw for example. Both of these motions can theoretically be sustained by a real vehicle for an infinite amount of time. Since The platform cannot surge or yaw infinitely, a different motion must be added in order to simulate this effect. In the case of surge, the platform would be allowed to move forward linearly at the start of the motion, and then pitched backward to maintain the feeling of forward acceleration. While this is happening, the platform would need to recover from the linear motion by translating itself back toward its initial position. This must be done in such a way that it successfully tricks the driver into ignoring this reversing motion, so as to preserve the realism of the simulation. The standard approach to this problem is to employ the Classical Washout Algorithm, which uses high and low pass filters to "washout" the undesirable recovery motions of the simulator.
 
 The first motion the design team decided to tackle was yaw. Yaw is currently being investigated as it is one of the most problematic motions to washout. A real vehicle can yaw infinitely, but the motion simulator is limited to a small angular range. Because of this, a natural starting point was to determine what the actual yaw limit of the platform was. This is currently being done using a MATLAB simulation of the platform motion. Once this limit is known, a good first iteration of the high pass filter for yaw will be developed.
+
+Andy and I (Dallis) are currently applying a state space vehicle dynamics model to solve for a range of potential yaw rates that could be simulated. Using a statistical distribution of the relevant vehicle parameters Prof Brown pointed us to here, 
+
+http://mne.psu.edu/ToBoldlyGo/Publications/Theses/2007_Lapapong_MS.pdf
+
+Andy and I were able to explore yaw rate for various speeds,
+
+(insert graph here) 
