@@ -23,3 +23,21 @@ Andy and I are exploring yaw rate for various speeds. Using the transfer functio
 By adding the high pass filter to this transfer function, we are able to manipulate the filter and observe the changes it has on the platform's motion. 
 
 (insert graph here) 
+
+During class on 2/29/16 (Happy leap Day!)
+
+Dallis and Andy are examining bode plots to find worst case scenario 
+
+(JPEG 1)
+
+Description of JPEG 1
+
+(JPEG 2)
+
+Description of JPEG 2
+
+(JPEG 3)
+
+Description of JPEG 3
+
+
