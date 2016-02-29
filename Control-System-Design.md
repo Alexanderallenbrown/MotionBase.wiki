@@ -35,8 +35,7 @@ Description of JPEG 1
 ![](https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/High-Pass-Filter-Creation/figures/delta_to_yaw_c.png)
 
 Description of JPEG 2
-
-(JPEG 3)
+![](https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/High-Pass-Filter-Creation/figures/detla_to_ay_commanded.png)
 
 Description of JPEG 3
 
