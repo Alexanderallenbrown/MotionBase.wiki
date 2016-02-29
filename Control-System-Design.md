@@ -28,7 +28,7 @@ During class on 2/29/16 (Happy leap Day!)
 
 Dallis and Andy are examining bode plots to find worst case scenario 
 
-(JPEG 1)
+![](https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/High-Pass-Filter-Creation/figures/delta_to_tilt_commanded.png)
 
 Description of JPEG 1
 
