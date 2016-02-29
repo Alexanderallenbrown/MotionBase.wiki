@@ -32,7 +32,7 @@ Dallis and Andy are examining bode plots to find worst case scenario
 
 Description of JPEG 1
 
-(JPEG 2)
+![](https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/High-Pass-Filter-Creation/figures/delta_to_yaw_c.png)
 
 Description of JPEG 2
 
