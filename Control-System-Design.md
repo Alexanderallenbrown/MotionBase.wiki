@@ -29,12 +29,15 @@ During class on 2/29/16 (Happy leap Day!)
 Dallis and Andy are examining bode plots to find worst case scenario 
 
 ![](https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/High-Pass-Filter-Creation/figures/delta_to_tilt_commanded.png)
+
 Commanded ax tilt of the Platform
 
 ![](https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/High-Pass-Filter-Creation/figures/delta_to_yaw_c.png)
+
 Commanded yaw of the Platform
 
 ![](https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/High-Pass-Filter-Creation/figures/detla_to_ay_commanded.png)
+
 Commanded ay tilt of the Platform
 
 
