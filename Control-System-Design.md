@@ -18,7 +18,7 @@ Andy and I (Dallis) are currently applying a simple 2D state space vehicle dynam
 
 http://mne.psu.edu/ToBoldlyGo/Publications/Theses/2007_Lapapong_MS.pdf
 
-Andy and I are exploring yaw rate for various speeds. Using the transfer function of the vehicle motion we are able to see the resulting platform yaw for a sinusoidal vehicle yaw, which was taken to be 5 degrees.
+Andy and I are exploring yaw rate for various speeds. Using the transfer function of the vehicle motion we are able to see the resulting platform yaw for a sinusoidal vehicle yaw, which was taken to be 5 degrees. 
 
 By adding the high pass filter to this transfer function, we are able to manipulate the filter and observe the changes it has on the platform's motion. 
 
