@@ -40,5 +40,7 @@ Commanded ay tilt of the Platform
 
 Sinusoidal delta input of 5sin(wt) will be input, and the motion envelope that results will be examined to see if the platform is capable of the commanded motions. The torque needed to be supplied by the motors to achieve this will also be examined.
 
-Report transfer functions here!!!!
+![](https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/High-Pass-Filter-Creation/figures/Capture.PNG)
+
+Simulink Diagram of current simulation
 
