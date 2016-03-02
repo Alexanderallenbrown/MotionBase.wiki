@@ -3,14 +3,18 @@ There are many different types of motors that offer unique advantages or disadva
 
 
 ###DC###
-DC motors are the most basic type of motor. A nice explanation of how these motors work can be found here:
+DC motors are the most basic type of electric motor. A nice explanation of how these motors work can be found here:
 
 [![DC Motor](http://img.youtube.com/vi/LAtPHANEfQo/0.jpg)](http://www.youtube.com/watch?v=LAtPHANEfQo)
 
 Typically, these types of motors are used in low power, low torque applications, and are generally the cheapest option for a motor. Beefier DC motors do exist, but require a lot of power to produce the amount of torque needed for these types of motion simulators. The power supplies and car batteries required to run these DC motors can drive the cost of using these motors very high. Using a DC motor for our application is not the best in terms of cost or torque requirements. 
 
-###AC###
+###AC Induction###
+AC motors operate a little differently than DC motors. A quick, but effective explanation of how AC motors work can be found here:
 
+[![AC Motor](https://img.youtube.com/vi/LtJoJBUSe28/0.jpg)](https://www.youtube.com/watch?v=LtJoJBUSe28)
+
+AC motors are relatively inexpensive and robust, leading to widespread use in industry in many applications. One main difference between AC and DC motors is how one controls the speed of the motor. DC motors change speed based on the voltage supplied to it. AC motor speed cannot be controlled this way. Rather, the relative speed of the motor must be changed by changing the frequency of the power supplied to it. In the US, power coming out of the wall has a frequency of 60 Hz. This calls for the need of a variable frequency drive (VFD) that can change the frequency of the power. When choosing an AC motor to use in a motion simulator, a separate VFD is required for each motor. Although this adds cost to the budget, it is still comparable or even cheaper than some of the other options.
 
 ###Servo###
 
