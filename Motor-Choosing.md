@@ -7,6 +7,7 @@ DC motors are the most basic type of motor. A nice explanation of how these moto
 
 [![DC Motor](http://img.youtube.com/vi/LAtPHANEfQo/0.jpg)](http://www.youtube.com/watch?v=LAtPHANEfQo)
 
+Typically, these types of motors are used in low power, low torque applications, and are generally the cheapest option for a motor. Beefier DC motors do exist, but require a lot of power to produce the amount of torque needed for these types of motion simulators. The power supplies and car batteries required to run these DC motors can drive the cost of using these motors very high. Using a DC motor for our application is not the best in terms of cost or torque requirements. 
 
 ###AC###
 
@@ -17,10 +18,11 @@ DC motors are the most basic type of motor. A nice explanation of how these moto
 
 ## Gearboxes ##
 
+### Worm gear vs. Helical gear ###
 
 
 ## Variable Frequency Drives (VFD) ##
 
 
 
-## Something else ##
+## Our selection ##
