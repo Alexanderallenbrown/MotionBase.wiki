@@ -52,4 +52,6 @@ Andy and I (Dallis) determined the maximum roll angle of the platform given the 
 
 Error in the control arm length vs Platform Roll angle 
 
-![]()
+![](https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/High-Pass-Filter-Creation/figures/Roll_angle_plot.bmp)
+
+Roll angle of the Platform vs angle of each motor arm
