@@ -48,4 +48,4 @@ Simulink Diagram of current simulation
 
 Andy and I (Dallis) determined the maximum roll angle of the platform given the physical sizes of Mac's CAD design. The angle limit is shown below, along with the angle of each motor arm which would correspond to this motion.
 
-
+![]()
