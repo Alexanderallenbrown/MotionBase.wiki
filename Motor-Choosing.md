@@ -4,6 +4,7 @@ There are many different types of motors that offer unique advantages or disadva
 
 ###DC###
 DC motors are the most basic type of motor. A nice explanation of how these motors work can be found here:
+
 [![DC Motor](http://img.youtube.com/vi/LAtPHANEfQo/0.jpg)](http://www.youtube.com/watch?v=LAtPHANEfQo)
 
 
