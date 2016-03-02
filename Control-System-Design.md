@@ -44,3 +44,8 @@ Sinusoidal delta input of 5sin(wt) will be input, and the motion envelope that r
 
 Simulink Diagram of current simulation
 
+### Roll Limit Exploration
+
+Andy and I (Dallis) determined the maximum roll angle of the platform given the physical sizes of Mac's CAD design. The angle limit is shown below, along with the angle of each motor arm which would correspond to this motion.
+
+
