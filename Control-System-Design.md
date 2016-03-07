@@ -15,31 +15,27 @@ The physical limits of the platform are more imposing in motions directions than
 The first motion the design team decided to tackle was yaw. Yaw is currently being investigated as it is one of the most problematic motions to washout. A real vehicle can yaw infinitely, but the motion simulator is limited to a small angular range. Because of this, a natural starting point was to determine what the actual yaw limit of the platform was. This is currently being done using a MATLAB simulation of the platform motion. Once this limit is known, a good first iteration of the high pass filter for yaw will be developed.
 
 ## Physical Limitations of the Platform
-Andy and I (Dallis) are currently applying a simple 2D state space vehicle dynamics model to solve for a range of potential yaw rates that could be simulated. Using a statistical distribution of the relevant vehicle parameters Prof Brown pointed us to [here](http://mne.psu.edu/ToBoldlyGo/Publications/Theses/2007_Lapapong_MS.pdf)
+A simple 2-D state space vehicle dynamics model (the bicycle model) was used to solve for a range of potential yaw rates that could be simulated by the motion base. Using a statistical distribution of relevant vehicle parameters obtained [here](http://mne.psu.edu/ToBoldlyGo/Publications/Theses/2007_Lapapong_MS.pdf), the design team was able to begin simulating a 50th percentile vehicle in the motion base. 
 
-Andy and I are exploring yaw rate for various speeds. Using the transfer function of the vehicle motion we are able to see the resulting platform yaw for a sinusoidal vehicle yaw, which was taken to be 5 degrees. 
-
-By adding the high pass filter to this transfer function, we are able to manipulate the filter and observe the changes it has on the platform's motion. 
-
-Dallis and Andy are examining bode plots to find worst case scenario
+The first objective was exploring yaw rate for various vehicle speeds. Using the transfer function of the vehicle motion that was achieved through use of the bicycle model, the team was able to see the resulting platform yaw for a sinusoidal vehicle steering input, which was taken to be 5 degrees. By adding the high pass filter to this transfer function, the team was able to manipulate the filter and observe the changes it has on the platform's motion. A bode plot from this analysis is shown below:
  
 ![](https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/High-Pass-Filter-Creation/figures/delta_to_tilt_commanded.png)
 
-                Commanded tilt due to x acceleration of the Platform
+Commanded Tilt due to x Acceleration of the Platform
 
 ![](https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/High-Pass-Filter-Creation/figures/delta_to_yaw_c.png)
 
-Commanded yaw of the Platform
+Commanded Yaw of the Platform
 
 ![](https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/High-Pass-Filter-Creation/figures/detla_to_ay_commanded.png)
 
-Commanded ay tilt of the Platform
+Commanded Tilt due to y Acceleration of the Platform
 
 Sinusoidal delta input of 5sin(wt) will be input, and the motion envelope that results will be examined to see if the platform is capable of the commanded motions. The torque needed to be supplied by the motors to achieve this will also be examined.
 
 ![](https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/High-Pass-Filter-Creation/figures/Capture.PNG)
 
-Simulink Diagram of current simulation
+Simulink Diagram of Current Simulation
 
 ### Roll Limit Exploration
 
@@ -47,8 +43,8 @@ Andy and I (Dallis) determined the maximum roll angle of the platform given the 
 
 ![](https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/High-Pass-Filter-Creation/figures/Platform_Roll_error.bmp)
 
-Error in the control arm length vs Platform Roll angle 
+Error in the Control Arm Length vs Platform Roll Angle 
 
 ![](https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/High-Pass-Filter-Creation/figures/Roll_angle_plot.bmp)
 
-Roll angle of the Platform vs angle of each motor arm
+Roll Angle of the Platform vs Angle of Each Motor Arm
