@@ -35,15 +35,15 @@ Once the sinusoidal steering input of 5sin(wt) was input, the motion envelope th
 
 ![](https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/High-Pass-Filter-Creation/figures/Capture.PNG)
 
-Simulink Diagram of Current Simulation
+Simulink Diagram of Steering "delta" Input Simulation
 
 ### Roll Limit Exploration
 
-Andy and I (Dallis) determined the maximum roll angle of the platform given the physical sizes of Mac's CAD design. The angle limit is shown below, along with the angle of each motor arm which would correspond to this motion.
+Next, the maximum roll angle of the platform given the physical sizes of the CAD design [here] () was determined. The angle limit (16 degrees) is shown below, along with the angle of each motor arm which would correspond to this motion. This roll angle was deemed to be enough, meaning that the team was happy with a roll capability of 16 degrees. Below "error" is taken to be the error in the calculated lengths of the control arms compared to the actual lengths of the control arms. 
 
 ![](https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/High-Pass-Filter-Creation/figures/Platform_Roll_error.bmp)
 
-Error in the Control Arm Length vs Platform Roll Angle 
+Error in the Control Arm Length vs Platform Roll Angle. 
 
 ![](https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/High-Pass-Filter-Creation/figures/Roll_angle_plot.bmp)
 
