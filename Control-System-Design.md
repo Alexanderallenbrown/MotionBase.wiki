@@ -4,7 +4,7 @@
 
 See the notebook (also located in the code repo in the python/ subdirectory) [here](http://nbviewer.jupyter.org/github/Alexanderallenbrown/MotionBase/blob/master/python/RotaryStewartPlatform.ipynb)
 
-## High Pass Filters
+## Filter Creation
 
 High pass filters are extremely important to a properly functioning motion simulator. The point of adding high pass filters is evident when one considers the motion of real vehicles and compares this consideration to the possible motion of the simulator. While the motion simulator is capable of motion in six degrees of freedom (surge, sway, heave, roll, pitch, and yaw) just like a real vehicle, however the physical limits on these motions imposed by the design of the simulator mean that it is not capable of perfectly mimicking motion of the vehicle. This means the simulator must use its limited range of motion to trick the user into thinking he or she is in fact experiencing the real deal.
 
