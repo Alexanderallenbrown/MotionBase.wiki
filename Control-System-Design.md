@@ -31,7 +31,7 @@ Commanded Yaw of the Platform
 
 Commanded Tilt due to y Acceleration of the Platform
 
-Sinusoidal delta input of 5sin(wt) will be input, and the motion envelope that results will be examined to see if the platform is capable of the commanded motions. The torque needed to be supplied by the motors to achieve this will also be examined.
+Once the sinusoidal steering input of 5sin(wt) was input, the motion envelope that resulted was examined to see if the platform was capable of the commanded motions. The torque needed to be supplied by the motors to achieve this was also examined. Below is a block diagram of the simulation. Note that the outputs from this simulation are the result only of a simulated steering input.
 
 ![](https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/High-Pass-Filter-Creation/figures/Capture.PNG)
 
