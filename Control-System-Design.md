@@ -39,7 +39,7 @@ Simulink Diagram of Steering "delta" Input Simulation
 
 ### Roll Limit Exploration
 
-Next, the maximum roll angle of the platform given the physical sizes of the CAD design [here] () was determined. The angle limit (about 18 degrees) is shown below, along with the angle of each motor arm which would correspond to this motion. This roll angle was deemed to be enough, meaning that the team was happy with a roll capability of about 18 degrees. Below "error" is taken to be the error in the calculated lengths of the control arms compared to the actual lengths of the control arms. 
+Next, the maximum roll angle of the platform given the physical sizes of the CAD design [here] (https://github.com/Alexanderallenbrown/MotionBase/wiki/Mechanical-Design#second-iteration) was determined. The angle limit (about 18 degrees) is shown below, along with the angle of each motor arm which would correspond to this motion. This roll angle was deemed to be enough, meaning that the team was happy with a roll capability of about 18 degrees. Below "error" is taken to be the error in the calculated lengths of the control arms compared to the actual lengths of the control arms. 
 
 ![](https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/High-Pass-Filter-Creation/figures/Platform_Roll_error.bmp)
 
