@@ -27,6 +27,7 @@ AC motors are relatively inexpensive and robust, leading to widespread use in in
 
 ## Variable Frequency Drives (VFD) ##
 
+(http://www.globalspec.com/reference/59729/203279/chapter-7-speed-control-of-induction-motors)[Controlling Induction Motors with VFDs]
 
 
 ## Our selection ##
