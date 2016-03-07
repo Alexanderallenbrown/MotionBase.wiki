@@ -21,11 +21,13 @@ Andy and I are exploring yaw rate for various speeds. Using the transfer functio
 
 By adding the high pass filter to this transfer function, we are able to manipulate the filter and observe the changes it has on the platform's motion. 
 
-Dallis and Andy are examining bode plots to find worst case scenario 
+Dallis and Andy are examining bode plots to find worst case scenario
+ 
+<div style="text-align:center" markdown="1">
 
-![](https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/High-Pass-Filter-Creation/figures/delta_to_tilt_commanded.png)
+![](https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/High-Pass-Filter-Creation/figures/delta_to_tilt_commanded.png "Commanded tilt due to x acceleration of the Platform")
 
-Commanded ax tilt of the Platform
+Commanded tilt due to x acceleration of the Platform
 
 ![](https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/High-Pass-Filter-Creation/figures/delta_to_yaw_c.png)
 
