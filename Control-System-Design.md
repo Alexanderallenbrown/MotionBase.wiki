@@ -12,8 +12,7 @@ The physical limits of the platform are more imposing in motions directions than
 
 The first motion the design team decided to tackle was yaw. Yaw is currently being investigated as it is one of the most problematic motions to washout. A real vehicle can yaw infinitely, but the motion simulator is limited to a small angular range. Because of this, a natural starting point was to determine what the actual yaw limit of the platform was. This is currently being done using a MATLAB simulation of the platform motion. Once this limit is known, a good first iteration of the high pass filter for yaw will be developed.
 
-Andy and I (Dallis) are currently applying a simple 2D state space vehicle dynamics model to solve for a range of potential yaw rates that could be simulated. Using a statistical distribution of the relevant vehicle parameters Prof Brown pointed us to [here], 
-(http://mne.psu.edu/ToBoldlyGo/Publications/Theses/2007_Lapapong_MS.pdf)
+Andy and I (Dallis) are currently applying a simple 2D state space vehicle dynamics model to solve for a range of potential yaw rates that could be simulated. Using a statistical distribution of the relevant vehicle parameters Prof Brown pointed us to [here](http://mne.psu.edu/ToBoldlyGo/Publications/Theses/2007_Lapapong_MS.pdf)
 
 Andy and I are exploring yaw rate for various speeds. Using the transfer function of the vehicle motion we are able to see the resulting platform yaw for a sinusoidal vehicle yaw, which was taken to be 5 degrees. 
 
