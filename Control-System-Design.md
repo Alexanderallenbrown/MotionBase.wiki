@@ -4,8 +4,6 @@
 
 See the notebook (also located in the code repo in the python/ subdirectory) [here](http://nbviewer.jupyter.org/github/Alexanderallenbrown/MotionBase/blob/master/python/RotaryStewartPlatform.ipynb)
 
-Here you will discuss your control algorithm development, complete with plots from simulations etc. 
-
 ## High Pass Filters
 
 High pass filters are extremely important to a properly functioning motion simulator. The point of adding high pass filters is evident when one considers the motion of real vehicles and compares this consideration to the possible motion of the simulator. While the motion simulator is capable of motion in six degrees of freedom (surge, sway, heave, roll, pitch, and yaw) just like a real vehicle, however the physical limits on these motions imposed by the design of the simulator mean that it is not capable of perfectly mimicking motion of the vehicle. This means the simulator must use its limited range of motion to trick the user into thinking he or she is in fact experiencing the real deal.
@@ -14,15 +12,12 @@ The physical limits of the platform are more imposing in motions directions than
 
 The first motion the design team decided to tackle was yaw. Yaw is currently being investigated as it is one of the most problematic motions to washout. A real vehicle can yaw infinitely, but the motion simulator is limited to a small angular range. Because of this, a natural starting point was to determine what the actual yaw limit of the platform was. This is currently being done using a MATLAB simulation of the platform motion. Once this limit is known, a good first iteration of the high pass filter for yaw will be developed.
 
-Andy and I (Dallis) are currently applying a simple 2D state space vehicle dynamics model to solve for a range of potential yaw rates that could be simulated. Using a statistical distribution of the relevant vehicle parameters Prof Brown pointed us to here, 
-
-http://mne.psu.edu/ToBoldlyGo/Publications/Theses/2007_Lapapong_MS.pdf
+Andy and I (Dallis) are currently applying a simple 2D state space vehicle dynamics model to solve for a range of potential yaw rates that could be simulated. Using a statistical distribution of the relevant vehicle parameters Prof Brown pointed us to [here], 
+(http://mne.psu.edu/ToBoldlyGo/Publications/Theses/2007_Lapapong_MS.pdf)
 
 Andy and I are exploring yaw rate for various speeds. Using the transfer function of the vehicle motion we are able to see the resulting platform yaw for a sinusoidal vehicle yaw, which was taken to be 5 degrees. 
 
 By adding the high pass filter to this transfer function, we are able to manipulate the filter and observe the changes it has on the platform's motion. 
-
-During class on 2/29/16 (Happy leap Day!)
 
 Dallis and Andy are examining bode plots to find worst case scenario 
 
