@@ -17,7 +17,7 @@ The first motion the design team decided to tackle was yaw. Yaw is currently bei
 ## Physical Limitations of the Platform
 A simple 2-D state space vehicle dynamics model (the bicycle model) was used to solve for a range of potential yaw rates that could be simulated by the motion base. Using a statistical distribution of relevant vehicle parameters obtained [here](http://mne.psu.edu/ToBoldlyGo/Publications/Theses/2007_Lapapong_MS.pdf), the design team was able to begin simulating a 50th percentile vehicle in the motion base. 
 
-The first objective was exploring yaw rate for various vehicle speeds. Using the transfer function of the vehicle motion that was achieved through use of the bicycle model, the team was able to see the resulting platform yaw for a sinusoidal vehicle steering input, which was taken to be 5 degrees. By adding the high pass filter to this transfer function, the team was able to manipulate the filter and observe the changes it has on the platform's motion. A bode plot from this analysis is shown below:
+The first objective was exploring yaw rate for various vehicle speeds. Using the transfer function of the vehicle motion that was achieved through use of the bicycle model, the team was able to see the resulting platform yaw for a sinusoidal vehicle steering input, which was taken to be 5 degrees. By adding the high pass filter to this transfer function, the team was able to manipulate the filter and observe the changes it has on the platform's motion. Bode plots from this analysis are shown below:
  
 ![](https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/High-Pass-Filter-Creation/figures/delta_to_tilt_commanded.png)
 
