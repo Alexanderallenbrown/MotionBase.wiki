@@ -29,7 +29,8 @@ Commanded Tilt due to x Acceleration of the Platform and Error
 
 Commanded Tilt due to y Acceleration of the Platform and Error
 
-![](https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/High-Pass-Filter-Creation/figures/delta_to_yaw_c.png)![](https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/HighPassFilterDemos/Simulations/yaw_error2.jpg)
+<ing src="https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/High-Pass-Filter-Creation/figures/delta_to_yaw_c.png" width="300">
+![](https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/HighPassFilterDemos/Simulations/yaw_error2.jpg)
 
 Commanded Yaw of the Platform and Error
 
