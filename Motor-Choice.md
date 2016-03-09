@@ -1,3 +1,4 @@
+
 ## Torque-Omega Motor Curve ##
 In order to determine motor specifications, it is necessary to calculate potential angular velocity requests from the controller and their corresponding torque requirements. To achieve this, a Matlab simulation was created to process driving data and subsequently calculate torque and angular velocity values. The methods used in the simulation will not be specified on this page. The following Rotary Stewart dimensions were used in plot generation for the image on this page.
 
@@ -19,7 +20,7 @@ The connecting rods and motor arms were assumed to be massless. The [data file](
 
 ![Torque-Omega](https://github.com/Alexanderallenbrown/MotionBase/blob/checking-torque-code/figures/Torque-Omega_Curve.png)
 
-At this time, the simulation produces a conservative estimate of the torques required to achieve desired angular velocities because it does not reduce the total torque value to the torque in the direction of the motor shaft. Future revisions of the code will make this reduction.
+At this time, the simulation produces a conservative estimate of the torques required to achieve desired angular velocities because it does not reduce the total torque value to the torque in the direction of the motor shaft. Future revisions of the code will make this reduction. The motor choice must be made based on simulated torque and angular velocity values.
 
 ## Types of Motors ##
 There are many different types of motors that offer unique advantages or disadvantages depending on their application. This page will focus on 3 major types of motors: DC, AC, and Servo, listed from least expensive to most expensive. This page will also go through the considerations and concerns of each type of motor as well as the final motor choice for this project. 
