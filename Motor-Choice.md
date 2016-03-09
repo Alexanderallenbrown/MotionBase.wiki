@@ -50,6 +50,15 @@ Helical gears are similar to spur gears, but their teeth are cut at angles to ea
 
 ## Our selection ##
 
+###Motor###
+![Motor](https://github.com/Alexanderallenbrown/MotionBase/blob/master/figures/m_tprs56cmtrs.jpg)
 
 
+###Gearbox###
+![Gearbox](https://github.com/Alexanderallenbrown/MotionBase/blob/master/figures/m_wga50m080h1.jpg)
+
+
+###VFD###
+
+<img src="https://github.com/Alexanderallenbrown/MotionBase/blob/master/figures/2525_1_.jpg" width = "240">
 
