@@ -24,7 +24,8 @@ The first objective was exploring yaw rate for various vehicle speeds. Using the
 
 Commanded Tilt due to x Acceleration of the Platform and Error
 
-![](https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/High-Pass-Filter-Creation/figures/detla_to_ay_commanded.png)![](https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/HighPassFilterDemos/Simulations/yaw_error1.jpg)
+![](https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/High-Pass-Filter-Creation/figures/detla_to_ay_commanded.png)
+![](https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/HighPassFilterDemos/Simulations/yaw_error1.jpg)
 
 Commanded Tilt due to y Acceleration of the Platform and Error
 
