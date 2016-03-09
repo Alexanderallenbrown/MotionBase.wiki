@@ -32,9 +32,9 @@ Commanded Tilt due to y Acceleration of the Platform and Error
 
 Commanded Yaw of the Platform and Error
 
-Once the sinusoidal steering input of 5sin(wt) was input, the motion envelope that resulted was examined to see if the platform was capable of the commanded motions. The torque needed to be supplied by the motors to achieve this was also examined. Below is a block diagram of the simulation. Note that the outputs from this simulation are the result only of a simulated steering input.
+Once the sinusoidal steering input of 5sin(wt) was input, the motion envelope that resulted was examined to see if the platform was capable of the commanded motions. The torque needed to be supplied by the motors to achieve this was also examined. Below is a block diagram of the simulation. Note that the outputs from this simulation are the result only of a simulated steering input. The structure of this block diagram can be viewed as a snippet of the block diagram for the entire system, as this is a good representation of the layout it follows.
 
-![](https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/High-Pass-Filter-Creation/figures/Capture.PNG)
+![](https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/High-Pass-Filter-Creation/figures/RevisedBlockDiagram.jpg)
 
 Simulink Diagram of Steering "delta" Input Simulation
 
