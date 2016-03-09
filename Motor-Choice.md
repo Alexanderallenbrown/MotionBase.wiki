@@ -1,5 +1,5 @@
 ## Torque-Omega Motor Curve ##
-After running data through a platform simulation in Matlab, torque and angular velocity values were calculated for the following Rotary Stewart specs:
+In order to determine motor specifications, it is necessary to calculate potential angular velocity requests from the controller and their corresponding torque requirements. To achieve this, a Matlab simulation was created to process driving data and subsequently calculate torque and angular velocity values. The methods used in the simulation will not be specified on this page. The following Rotary Stewart dimensions were used in plot generation for the image on this page.
 
     Base radius = 0.402 m
 
@@ -15,11 +15,11 @@ After running data through a platform simulation in Matlab, torque and angular v
 
     Inertia = 15.63, 35.35, 40.50 kg-m^2
 
-The connecting rods and motor arms were assumed to be massless. The simulation result:
+The connecting rods and motor arms were assumed to be massless. The [data file](MotionBase/motor_torque/2015-01-24_11-49-26.csv) used for the simulation was recorded in a truck traveling along the on-ramp from route PA-22 to PA-33. The simulation result:
 
-![Torque-Omega_Curve](https://github.com/Alexanderallenbrown/MotionBase/blob/master/figures/Torque-Omega_Curve.jpg)
+![Torque-Omega](MotionBase/figures/Torque-Omega_Curve.png)
 
-At this time, the simulation produces a conservative estimate of the torques required to achieve desired angular velocities because it does not reduce the total torque value to the torque in the direction of the motor shaft.
+At this time, the simulation produces a conservative estimate of the torques required to achieve desired angular velocities because it does not reduce the total torque value to the torque in the direction of the motor shaft. Future revisions of the code will make this reduction.
 
 ## Types of Motors ##
 There are many different types of motors that offer unique advantages or disadvantages depending on their application. This page will focus on 3 major types of motors: DC, AC, and Servo, listed from least expensive to most expensive. This page will also go through the considerations and concerns of each type of motor as well as the final motor choice for this project. 
@@ -84,4 +84,3 @@ Helical gears are similar to spur gears, but their teeth are cut at angles to ea
 ###VFD###
 
 <img src="https://github.com/Alexanderallenbrown/MotionBase/blob/master/figures/2525_1_.jpg" width = "240">
-
