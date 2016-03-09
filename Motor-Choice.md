@@ -1,3 +1,26 @@
+## Torque-Omega Motor Curve ##
+After running data through a platform simulation in Matlab, torque and angular velocity values were calculated for the following Rotary Stewart specs:
+
+    Base radius = 0.402 m
+
+    Platform radius = 0.265 m
+
+    Motor arm length = 0.16 m
+
+    Connecting rod length = 1 m
+
+    Rest height of platform = 1 m
+
+    Mass of platform = 155 kg
+
+    Inertia = 15.63, 35.35, 40.50 kg-m^2
+
+The connecting rods and motor arms were assumed to be massless. The simulation result:
+
+![Torque-Omega_Curve](https://github.com/Alexanderallenbrown/MotionBase/blob/master/figures/Torque-Omega_Curve.jpg)
+
+At this time, the simulation produces a conservative estimate of the torques required to achieve desired angular velocities because it does not reduce the total torque value to the torque in the direction of the motor shaft.
+
 ## Types of Motors ##
 There are many different types of motors that offer unique advantages or disadvantages depending on their application. This page will focus on 3 major types of motors: DC, AC, and Servo, listed from least expensive to most expensive. This page will also go through the considerations and concerns of each type of motor as well as the final motor choice for this project. 
 
