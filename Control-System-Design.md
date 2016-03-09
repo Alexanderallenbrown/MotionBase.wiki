@@ -18,11 +18,9 @@ The first motion the design team decided to tackle was yaw. Yaw was investigated
 A simple 2-D state space vehicle dynamics model (the bicycle model) was used to solve for a range of potential yaw rates that could be simulated by the motion base. Using a statistical distribution of relevant vehicle parameters obtained [here](http://mne.psu.edu/ToBoldlyGo/Publications/Theses/2007_Lapapong_MS.pdf), the design team was able to begin simulating a 50th percentile vehicle in the motion base. 
 
 The first objective was exploring yaw rate for various vehicle speeds. Using the transfer function of the vehicle motion that was achieved through use of the bicycle model, the team was able to see the resulting platform yaw for a sinusoidal vehicle steering input, which was taken to be 5 degrees. By adding the high pass filter to this transfer function, the team was able to manipulate the filter and observe the changes it has on the platform's motion. Bode plots from this analysis are shown below:
-Bode Plot                  |    Error
-:-------------------------:|:-------------------------:
-![](https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/High-Pass-Filter-Creation/figures/delta_to_tilt_commanded.png)  |  ![](https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/HighPassFilterDemos/Simulations/yaw_error3.jpg)
 
-![](https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/High-Pass-Filter-Creation/figures/delta_to_tilt_commanded.png)
+
+![](https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/High-Pass-Filter-Creation/figures/delta_to_tilt_commanded.png) ![](https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/HighPassFilterDemos/Simulations/yaw_error3.jpg)
 
 Commanded Tilt due to x Acceleration of the Platform
 
