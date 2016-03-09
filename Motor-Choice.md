@@ -16,7 +16,7 @@ In order to determine motor specifications, it is necessary to calculate potenti
 
     Inertia = 15.63, 35.35, 40.50 kg-m^2
 
-The connecting rods and motor arms were assumed to be massless. The [data file](https://github.com/Alexanderallenbrown/MotionBase/blob/checking-torque-code/motor_torque/2015-01-24_11-49-26.csv) used for the simulation was recorded in a truck traveling along the on-ramp from route PA-22 to PA-33. The simulation result:
+The connecting rods and motor arms were assumed to be massless. The [data file](https://github.com/Alexanderallenbrown/MotionBase/blob/checking-torque-code/motor_torque/2015-01-24_11-49-26.csv) used for the simulation was recorded using inertial measurements from an iPhone mounted in a 2013 Chevrolet Silverado traveling along the on-ramp from route PA-22 to PA-33. The simulation result:
 
 ![Torque-Omega](https://github.com/Alexanderallenbrown/MotionBase/blob/checking-torque-code/figures/Torque-Omega_Curve.png)
 
