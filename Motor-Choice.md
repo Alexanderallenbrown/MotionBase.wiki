@@ -33,7 +33,7 @@ Gearboxes work in a way that allows one to increase the torque of a motor at the
 ### Worm gear vs. Helical gear ###
 There were two main types of gearboxes considered: Worm gear and Helical gear. Worm gears, as shown below are a special-design gear system that only allow one gear to turn the other gear. Specifically, the design only allows the worm shaft to turn the worm wheel. The worm wheel is unable to to turn the worm shaft. Implemented with the motor, this does not allow the motor to turn if a rotational load is place on the output shaft. This is good for the motion base, as it takes the burden of keeping the mass stationary off of the motor. Using a worm gearbox, a constant torque is not required to keep the motion base from making undesirable movements. This is especially good for safety. If the power cuts out for some reason, the gearbox will take the weight of motion base, and it would not come crashing down. Without the gearbox, a cut in power would result in failure of the motors and the crashing down of the platform.
 
-![Worm Gear](https://github.com/Alexanderallenbrown/MotionBase/blob/master/figures/Worm_final_drive_.Manual_of_Driving_and_Maintenance.jpg)
+![Worm Gear](https://github.com/Alexanderallenbrown/MotionBase/blob/master/figures/Worm_final_drive_.Manual_of_Driving_and_Maintenance.jpg =x240)
 
 
 Helical gears are similar to spur gears, but their teeth are cut at angles to each other, as shown below. This allows for a gradual engagement of the teeth. Due to this gradual engagement, these types of gearboxes are quieter and able to carry a higher load than their spur gear counterparts. However, they don't prevent backdrive. Because of this as a safety concern, we will not be using a helical gearbox for our motion base.
