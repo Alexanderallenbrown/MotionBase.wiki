@@ -19,13 +19,26 @@ AC motors are relatively inexpensive and robust, leading to widespread use in in
 ###Servo###
 Servo motors, both AC and DC, are the most expensive of the three motor options considered. Servo motors differ from the other two in the way that their control system is built in. Servo motors have 3 basic components: a motor, a potentiometer, and a control circuit. As the motor turns, the potentiometer changes resistance, telling the control circuit precisely at what angle the motor shaft is. Servo motors also typically implement proportional control, meaning the speed of the motor's rotation depends on how far away the motor is from the desired position. If the motor has to turn 30 degrees, it will turn faster than if the motor has to turn 5 degrees. As the motor moves, it will slow down as it reaches the desired angle. 
 
-To set a desired angle, a pulse width modulation (PWM) is sent to the servo. 
+To set a desired angle, a pulse width modulation (PWM) is sent to the servo. A PMW, as shown below is a signal with a varying duty cycle length. Depending on the length of the duty cycle, the desired angle will change.
 
+![Servo Motor](https://github.com/Alexanderallenbrown/MotionBase/blob/master/figures/pwm_wave.png)
+
+If a force is placed on the motor trying to move it from the desired angle, the motor will resist it, up to its maximum torque rating. 
+
+The features associated with this type of motor are very desirable for the motion base. However, being the most expensive option, this kind of motor does not fit well in low-budget applications. If one has a large budget, servo motors would be the easiest to implement, as they are not able to be back-driven, up to their torque rating, and they are inherently position controlled based on a single input.
 
 ## Gearboxes ##
+Gearboxes work in a way that allows one to increase the torque of a motor at the cost of speed. For example, a 50:1 rated gearbox will allow one to increase the torque of the motor 50x while dropping its speed 50x. This is very desirable in the motion base application, as high torques are required to move the base. Gearboxes allow us to select cheaper motors with a high speed and sacrifice some of the unnecessary speed for desired torque.
 
 ### Worm gear vs. Helical gear ###
+There were two main types of gearboxes considered: Worm gear and Helical gear. Worm gears, as shown below are a special-design gear system that only allow one gear to turn the other gear. Specifically, the design only allows the worm shaft to turn the worm wheel. The worm wheel is unable to to turn the worm shaft. Implemented with the motor, this does not allow the motor to turn if a rotational load is place on the output shaft. This is good for the motion base, as it takes the burden of keeping the mass stationary off of the motor. Using a worm gearbox, a constant torque is not required to keep the motion base from making undesirable movements. This is especially good for safety. If the power cuts out for some reason, the gearbox will take the weight of motion base, and it would not come crashing down. Without the gearbox, a cut in power would result in failure of the motors and the crashing down of the platform.
 
+![Worm Gear](https://github.com/Alexanderallenbrown/MotionBase/blob/master/figures/Worm_final_drive_.Manual_of_Driving_and_Maintenance.jpg)
+
+
+Helical gears are similar to spur gears, but their teeth are cut at angles to each other, as shown below. This allows for a gradual engagement of the teeth. Due to this gradual engagement, these types of gearboxes are quieter and able to carry a higher load than their spur gear counterparts. However, they don't prevent backdrive. Because of this as a safety concern, we will not be using a helical gearbox for our motion base.
+
+![Helical Gear](https://github.com/Alexanderallenbrown/MotionBase/blob/master/figures/helical_gear.jpg)
 
 ## Variable Frequency Drives (VFD) ##
 
