@@ -43,7 +43,13 @@ Helical gears are similar to spur gears, but their teeth are cut at angles to ea
 
 ## Variable Frequency Drives (VFD) ##
 
+
+
 [http://www.globalspec.com/reference/59729/203279/chapter-7-speed-control-of-induction-motors](Controlling Induction Motors with VFDs)
 
 
 ## Our selection ##
+
+
+
+
