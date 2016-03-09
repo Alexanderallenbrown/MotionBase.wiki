@@ -17,7 +17,9 @@ AC motors operate a little differently than DC motors. A quick, but effective ex
 AC motors are relatively inexpensive and robust, leading to widespread use in industry in many applications. One main difference between AC and DC motors is how one controls the speed of the motor. DC motors change speed based on the voltage supplied to it. AC motor speed cannot be controlled this way. Rather, the relative speed of the motor must be changed by changing the frequency of the power supplied to it. In the US, power coming out of the wall has a frequency of 60 Hz. This calls for the need of a variable frequency drive (VFD) that can change the frequency of the power. When choosing an AC motor to use in a motion simulator, a separate VFD is required for each motor. Although this adds cost to the budget, it is still comparable or even cheaper than some of the other options.
 
 ###Servo###
+Servo motors, both AC and DC, are the most expensive of the three motor options considered. Servo motors differ from the other two in the way that their control system is built in. Servo motors have 3 basic components: a motor, a potentiometer, and a control circuit. As the motor turns, the potentiometer changes resistance, telling the control circuit precisely at what angle the motor shaft is. Servo motors also typically implement proportional control, meaning the speed of the motor's rotation depends on how far away the motor is from the desired position. If the motor has to turn 30 degrees, it will turn faster than if the motor has to turn 5 degrees. As the motor moves, it will slow down as it reaches the desired angle. 
 
+To set a desired angle, a pulse width modulation (PWM) is sent to the servo. 
 
 
 ## Gearboxes ##
