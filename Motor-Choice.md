@@ -1,6 +1,6 @@
 ## Motor Control Testing ##
-The motor was tested for position control using the VFD, encoder, and an Arduino. The result:
-![video](https://github.com/Alexanderallenbrown/MotionBase/blob/master/figures/motor_pos_test.mp4)
+The motor was tested for position control using the VFD, encoder, and an Arduino. The result was awesome!
+Link to video [here](https://youtu.be/YGP6g-oG4bg).
 
 ## Torque-Omega Motor Curve ##
 In order to determine motor specifications, it is necessary to calculate potential angular velocity requests from the controller and their corresponding torque requirements. To achieve this, a Matlab simulation was created to process driving data and subsequently calculate torque and angular velocity values. The methods used in the simulation will not be specified on this page. The following Rotary Stewart dimensions were used in plot generation for the image on this page.
