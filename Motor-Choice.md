@@ -25,6 +25,13 @@ The connecting rods and motor arms were assumed to be massless. The [data file](
 
 At this time, the simulation produces a conservative estimate of the torques required to achieve desired angular velocities because it does not reduce the total torque value to the torque in the direction of the motor shaft. Future revisions of the code will make this reduction. The motor choice must be made based on simulated torque and angular velocity values.
 
+Simulated platform motion:
+![platform](https://github.com/Alexanderallenbrown/MotionBase/blob/master/motor_torque/simMotion.gif)
+
+Updated torque-omega curve, less conservative with acceleration and torque scaling.
+![t-w](https://github.com/Alexanderallenbrown/MotionBase/blob/master/figures/filtered t-w graph.png)
+![motor bounds](https://github.com/Alexanderallenbrown/MotionBase/blob/master/figures/motor bounds.png)
+
 ## Types of Motors ##
 There are many different types of motors that offer unique advantages or disadvantages depending on their application. This page will focus on 3 major types of motors: DC, AC, and Servo, listed from least expensive to most expensive. This page will also go through the considerations and concerns of each type of motor as well as the final motor choice for this project. 
 
