@@ -28,7 +28,7 @@ At this time, the simulation produces a conservative estimate of the torques req
 Simulated platform motion:
 ![platform](https://github.com/Alexanderallenbrown/MotionBase/blob/master/motor_torque/simMotion.gif)
 
-Updated torque-omega curve, less conservative with acceleration and torque scaling.
+Updated torque-omega curve, less conservative with acceleration and torque scaling:
 ![t-w](https://github.com/Alexanderallenbrown/MotionBase/blob/master/figures/filtered t-w graph.png)
 ![motor bounds](https://github.com/Alexanderallenbrown/MotionBase/blob/master/figures/motor bounds.png)
 
