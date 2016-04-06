@@ -1,3 +1,6 @@
+## Motor Control Testing ##
+The motor was tested for position control using the VFD, encoder, and an Arduino. The result:
+![video](https://github.com/Alexanderallenbrown/MotionBase/blob/master/figures/motor_pos_test.mp4)
 
 ## Torque-Omega Motor Curve ##
 In order to determine motor specifications, it is necessary to calculate potential angular velocity requests from the controller and their corresponding torque requirements. To achieve this, a Matlab simulation was created to process driving data and subsequently calculate torque and angular velocity values. The methods used in the simulation will not be specified on this page. The following Rotary Stewart dimensions were used in plot generation for the image on this page.
@@ -18,7 +21,7 @@ In order to determine motor specifications, it is necessary to calculate potenti
 
 The connecting rods and motor arms were assumed to be massless. The [data file](https://github.com/Alexanderallenbrown/MotionBase/blob/checking-torque-code/motor_torque/2015-01-24_11-49-26.csv) used for the simulation was recorded using inertial measurements from an iPhone mounted in a 2013 Chevrolet Silverado traveling along the on-ramp from route PA-22 to PA-33. The simulation result:
 
-![Torque-Omega](https://github.com/Alexanderallenbrown/MotionBase/blob/checking-torque-code/figures/Torque-Omega_Curve.png)
+![Torque-Omega](https://github.com/Alexanderallenbrown/MotionBase/blob/master/figures/Torque-Omega_Curve.png)
 
 At this time, the simulation produces a conservative estimate of the torques required to achieve desired angular velocities because it does not reduce the total torque value to the torque in the direction of the motor shaft. Future revisions of the code will make this reduction. The motor choice must be made based on simulated torque and angular velocity values.
 
