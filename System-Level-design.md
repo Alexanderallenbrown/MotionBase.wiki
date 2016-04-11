@@ -1,1 +1,3 @@
-This is where you will write about how the components of the system fit together, and how your design process reflects system level thinking.
+### From Simulation to Platform Motion
+
+![]()
