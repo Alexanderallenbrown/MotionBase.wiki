@@ -16,6 +16,7 @@ The Magnitude signal from the arduino is a PWM pulse, which, when tested, did no
 * Pin 5 - Encoder signal
 * Pin 6 - Encoder signal
 
+Links for these materials can be found in the Bill of Materials Digikey spreadsheet. NOTE: the transistors on this bill of materials sheet are the wrong transistors. The correct transistors are located on the Digikey_4-23 spreadsheet.
 
 Depending on how the arduino is programmed, this shield can be used for both open loop and close loop control. For open loop control, the potentiometer acts as both direction and speed control. The code for this open loop control is contained in the repository [here](https://github.com/Alexanderallenbrown/MotionBase/blob/master/MotorControl/BasicSpeedDirectionControl/BasicSpeedDirectionControl.ino)
 
