@@ -10,7 +10,10 @@
 
   To test the codes, a mini-platform which uses six servomotors instead of AC motors is constructed, and there is a difference in step 3 and 4. The difference is described below.  
 
+The software design can be visualized as follows:
 ![](https://github.com/Alexanderallenbrown/MotionBase/blob/master/figures/softwareFlowChart.png)
+which is part of the larger system:
+![](https://github.com/Alexanderallenbrown/MotionBase/blob/master/figures/Mechatronics%20control%20diagram_v3.png)
 
 ## PWM Signals
 ## Arduino Interrupt Function - Explained
