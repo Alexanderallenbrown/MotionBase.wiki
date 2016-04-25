@@ -1,6 +1,7 @@
 ##Summary  
   The Motion Base is going to simulate the motion of the car in SpeedDream. First, car.cpp sends the accelerations and angular velocities to Port 8102 using the UDP protocol.
-  In the next step, [speed_dreams_platform_thread.py](https://github.com/Alexanderallenbrown/MotionBase/blob/master/mini_platform/python/speed_dreams_platform_thread.py) reads these data from Port 8102. They are filtered and then converted to the desired Motion Base position, x, y, z and roll, pitch, yaw, and then sent to the Mega Arduino. 
+  In the next step, 
+[speed_dreams_platform_thread.py](https://github.com/Alexanderallenbrown/MotionBase/blob/master/mini_platform/python/speed_dreams_platform_thread.py) reads these data from Port 8102. They are filtered and then converted to the desired Motion Base position, x, y, z and roll, pitch, yaw, and then sent to the Mega Arduino. 
 
   Then, platform_simple.ino, uploaded to the Mega Arduino, computes the angles required for each of the six motors for the corresponding Motion Base position and sends the angles to their corresponding Arduino. 
 
