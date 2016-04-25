@@ -4,7 +4,7 @@
   In the next step, 
 [speed_dreams_platform_thread.py](https://github.com/Alexanderallenbrown/MotionBase/blob/master/mini_platform/python/speed_dreams_platform_thread.py) reads these data from Port 8102. They are filtered and then converted to the desired Motion Base position, x, y, z and roll, pitch, yaw, and then sent to the Mega Arduino. 
 
-  Then, [platform_simple](https://github.com/Alexanderallenbrown/MotionBase/blob/master/mini_platform/platform_simple/platform_simple.ino), uploaded to the Mega Arduino, computes the angles required for each of the six motors for the corresponding Motion Base position and sends the angles to their corresponding Arduino. 
+  Then, [platform_simple.ino](https://github.com/Alexanderallenbrown/MotionBase/blob/master/mini_platform/platform_simple/platform_simple.ino), uploaded to the Mega Arduino, computes the angles required for each of the six motors for the corresponding Motion Base position and sends the angles to their corresponding Arduino. 
 
   In the last step, encoder_P_Position.ino, uploaded to each Arduino, controls the angle of each motor. It reads in the motor angle from the encoder, which uses Interrupt Function and is explained below, implements P-D control, and sends command to the VFD. The command includes a voltage input to the direction port, and a voltage input to the drive port.
 
