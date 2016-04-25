@@ -1,4 +1,4 @@
-[blah](blah)## Motor Control Testing ##
+## Motor Control Testing ##
 The motor was tested for position control using the VFD, encoder, and an Arduino. The result was awesome!
 Link to video [here](https://youtu.be/YGP6g-oG4bg).
 
