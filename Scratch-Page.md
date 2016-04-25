@@ -33,3 +33,9 @@ Using this, let's find out how to calculate that angle! Given a vector r(p/o), a
 See this for some ideas: [here](https://github.com/ThomasKNR/RotaryStewartPlatform/blob/master/src_arduino_code/platform.ino)
 
 **hint**: you can't do this in closed form. You'll have to use some sort of "optimizer" to calculate the length of the vector between the motor arm and the platform for each motor, and decide whether to make the motor angle larger or smaller based on the difference between the connecting rod length and this distance. The link above uses this algorithm in the get_Alpha() function. I (AAB) can help with this if needed... I spent much of this evening writing this algorithm up in Python, and it works, but I want you guys to give it a shot on your own.
+
+## Arduino Interrupts in PWM Code
+Interrupts activate when there is a change in signal A or B from the encoder. When a change is detected, the interrupt function runs once, then the Arduino resumes looping where it left off. B is 90 degrees out of phase so if A just went HIGH and B is HIGH, we are moving forward; if A just went HIGH and B is LOW we are moving backward. The encoder count is increased or decreased by one count (according to the change) within the interrupt function. Within the loop the interrupts are turned off, the count is set to the current value, then interrupts are turned back on. This method ensures that the count value being operated on by the loop cannot change mid-loop.
+
+## Changing Mini-Platform Code to use PWM
+equation for PWM (us) to motor angle (rad): us = (zero(i) - theta(i))*servo_multiplier
