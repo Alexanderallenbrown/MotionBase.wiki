@@ -6,7 +6,7 @@
 
   Then, [platform_simple.ino](https://github.com/Alexanderallenbrown/MotionBase/blob/master/mini_platform/platform_simple/platform_simple.ino) uploads to the Mega Arduino, computes the angles required for each of the six motors for the corresponding Motion Base position and sends the angles to their corresponding Arduino. 
 
-  In the last step, [encoder_P_Position.ino](https://github.com/Alexanderallenbrown/MotionBase/blob/master/MotorControl/encoder_P_Position/encoder_P_Position.ino) uploaded to each Arduino, controls the angle of each motor. It reads in the motor angle from the encoder, which uses Interrupt Function and is explained below, implements P-D control, and sends command to the VFD. The command includes a voltage input to the direction port, and a voltage input to the drive port.
+  In the last step, [encoder_P_Position.ino](https://github.com/Alexanderallenbrown/MotionBase/blob/master/MotorControl/encoder_P_Position/encoder_P_Position.ino)  controls the angle of each motor. It reads in the motor angle from the encoder, which uses Interrupt Function and is explained below, implements P-D control, and sends command to the VFD. The command includes a voltage input to the direction port, and a voltage input to the drive port.
 
   To test the codes, a mini-platform which uses six servomotors instead of AC motors is constructed, and there is a difference in step 3 and 4. The difference is illustrated below.  
 
