@@ -40,3 +40,12 @@ For the second iteration, it was important to implement a design that would be c
 In future iterations, the steering wheel and support system for monitors (possibly 3 monitor setup) will be included. 
 
 One current concern is with the motor setup. Currently, the motors and gearboxes are basically free-floating. These should be mounted onto something solid, perhaps a frame of sorts. For now, this will allow us to get a sense of how much space the motion simulator will take up and whether there are any improvements that can be made to the design to save on space or be more advantageous in some way. 
+
+## Third Iteration
+
+![](https://github.com/Alexanderallenbrown/MotionBase/blob/master/figures/MotionBaseNew.jpg)
+![](https://github.com/Alexanderallenbrown/MotionBase/blob/master/figures/MotionBaseNew2.jpg)
+
+For the third iteration, it was imperative that all components exist in a way that is "buildable." This means that no component can be free-floating and the dimensions of all the components must reflect the dimensions of the components that will be manufactured. 
+
+Since the last iteration, a frame was build for the gearboxes, a plate support was designed with a hole for floor-mounting capabilities, and the monitor support system was designed. Not included in this design are the pedals and steering wheel. A support structure for the steering wheel will be included in the fourth iteration, but is not a concern until the platform can be controlled by the program.
