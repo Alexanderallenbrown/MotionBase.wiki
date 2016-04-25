@@ -77,21 +77,21 @@ Helical gears are similar to spur gears, but their teeth are cut at angles to ea
 
 ## Variable Frequency Drives (VFD) ##
 
-
-
-[http://www.globalspec.com/reference/59729/203279/chapter-7-speed-control-of-induction-motors](Controlling Induction Motors with VFDs)
-
+Variable frequency drives, or VFDs are required to control the speed of AC motors. Rather than changing the voltage sent to a DC motor to change the motor's speed, the frequency at which the voltage is sent to the AC motor must be changed. Nominally, a motor plugged into 240V 60Hz plug will spin at a specific speed. However, if the user wants to change speeds, a frequency of 50Hz or 70Hz may be required for the desired speed. A VFD is capable of delivering the motor the proper frequency for a certain speed. If an AC motor is to be used, there is added cost associated with using these motors because of the VFDs required to run them.
 
 ## Our selection ##
 
 ###Motor###
 ![Motor](https://github.com/Alexanderallenbrown/MotionBase/blob/master/figures/m_tprs56cmtrs.jpg)
 
+At the suggestion of Thanos, a user on the motion forum, these motors were tested first. Looking at the Torque-Omega Curves and the Data sheet of the motor, it was determined that these motors could provide the right amount of torque at the right amount of rotational speed when used with an 80:1 gearbox.
 
 ###Gearbox###
 ![Gearbox](https://github.com/Alexanderallenbrown/MotionBase/blob/master/figures/m_wga50m080h1.jpg)
 
+This 80:1 gearbox provides the torque needed for the platform, and the motor's maximum rotational speed is more than enough, even with the 80x reduction, for what was simulated.
 
 ###VFD###
-
 <img src="https://github.com/Alexanderallenbrown/MotionBase/blob/master/figures/2525_1_.jpg" width = "240">
+
+These VFDs were also at the suggestion of Thanos. They match the motors well, providing the right voltage and frequencies to drive the motors. 
