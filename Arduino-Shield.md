@@ -18,3 +18,12 @@ The Magnitude signal from the arduino is a PWM pulse, which, when tested, did no
 
 
 Depending on how the arduino is programmed, this shield can be used for both open loop and close loop control. For open loop control, the potentiometer acts as both direction and speed control. The code for this open loop control is contained in the repository [here](https://github.com/Alexanderallenbrown/MotionBase/blob/master/MotorControl/BasicSpeedDirectionControl/BasicSpeedDirectionControl.ino)
+
+###Materials###
+The following are required for each shield:
+* 2 - Tip42c PNP transistor 
+* 2 - Tip41c NPN transistor
+* 3 - 220kOhm resistor
+* 2 - 10kOhm resistor
+* 1 - 10kOhm linear potentiometer
+* 1 - 1microF capacitor
