@@ -1,4 +1,4 @@
-## Motor Control Testing ##
+[blah](blah)## Motor Control Testing ##
 The motor was tested for position control using the VFD, encoder, and an Arduino. The result was awesome!
 Link to video [here](https://youtu.be/YGP6g-oG4bg).
 
@@ -82,16 +82,20 @@ Variable frequency drives, or VFDs are required to control the speed of AC motor
 ## Our selection ##
 
 ###Motor###
+[Link to Motor](http://www.automationdirect.com/adc/Shopping/Catalog/Motors/AC_Motors_-_General_Purpose_and_Inverter_Duty_(0.25_-_300HP)/AC_Motors-General_Purpose,_Rolled_Steel,_IronHorse_(0.33_-_2HP)/3-Phase_Motors,_56C_(0.33_-_2HP)/MTR-P75-3BD18)
 ![Motor](https://github.com/Alexanderallenbrown/MotionBase/blob/master/figures/m_tprs56cmtrs.jpg)
 
 At the suggestion of Thanos, a user on the motion forum, these motors were tested first. Looking at the Torque-Omega Curves and the Data sheet of the motor, it was determined that these motors could provide the right amount of torque at the right amount of rotational speed when used with an 80:1 gearbox.
 
 ###Gearbox###
+[Link to Gearbox](http://www.automationdirect.com/adc/Shopping/Catalog/Power_Transmission_(Mechanical)/Aluminum_Worm_Gearboxes_(Speed_Reducers)/WGA-50M-080-H1)
 ![Gearbox](https://github.com/Alexanderallenbrown/MotionBase/blob/master/figures/m_wga50m080h1.jpg)
 
 This 80:1 gearbox provides the torque needed for the platform, and the motor's maximum rotational speed is more than enough, even with the 80x reduction, for what was simulated.
 
 ###VFD###
+[Link to VFD](https://www.driveswarehouse.com/p-2525-wj200-007sf.aspx)
 <img src="https://github.com/Alexanderallenbrown/MotionBase/blob/master/figures/2525_1_.jpg" width = "240">
 
 These VFDs were also at the suggestion of Thanos. They match the motors well, providing the right voltage and frequencies to drive the motors. 
+
