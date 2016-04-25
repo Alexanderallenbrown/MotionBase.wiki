@@ -1,4 +1,14 @@
-This is where you will diagram and explain how the source code you develop for the motion base works.
+##Summary  
+  The Motion Base is going to simulate the motion of the car in SpeedDream. First, a C++ code sends the accelerations and angular velocities to Port 8102 using the UDP protocol.
+ 
+  In the next step, speed_dreams_platform_thread.py reads these data from Port 8102. They are filtered and then converted to the desired Motion Base position, x, y, z and roll, pitch, yaw, and then sent to the Mega Arduino. 
+
+  Then, platform_simple.ino, uploaded to the Mega Arduino, computes the angles required for each of the six motors for the corresponding Motion Base position and sends the angles to their corresponding Arduino. 
+
+  In the last step, encoder_P_Position.ino, uploaded to each Arduino, controls the angle of each motor. It reads in the motor angle from the encoder, which uses Interrupt Function and is explained below, implements P-D control, and sends command to the VFD. The command includes a voltage input to the direction port, and a voltage input to the drive port.
+
+  To test the codes, a mini-platform which uses six servomotors instead of AC motors is constructed, and there is a difference in step 3 and 4. The difference is illustrated below.  
+
 
 ## PWM Signals
 ## Arduino Interrupt Function in PWM Code - Explained
