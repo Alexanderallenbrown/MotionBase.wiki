@@ -10,9 +10,10 @@
 
   To test the codes, a mini-platform which uses six servomotors instead of AC motors is constructed, and there is a difference in step 3 and 4. The difference is described below.  
 
-![](https://raw.githubusercontent.com/Alexanderallenbrown/MotionBase/master/figures/Mechatronics%20control%20diagram_v3.png)
+![](https://github.com/Alexanderallenbrown/MotionBase/blob/master/figures/softwareFlowChart.png)
+
 ## PWM Signals
-## Arduino Interrupt Function in PWM Code - Explained
+## Arduino Interrupt Function - Explained
 Interrupts activate when there is a change in signal A or B from the encoder. When a change is detected, the interrupt function runs once, then the Arduino resumes looping where it left off. B is 90 degrees out of phase so if A just went HIGH and B is HIGH, the motor is spinning forwards; if A just went HIGH and B is LOW the motor is spinning backwards. The encoder count is increased or decreased by one count (according to the change) within the interrupt function. Within the loop the interrupts are turned off, the count is set to the current value, then interrupts are turned back on. This method ensures that the count value being operated on by the loop cannot change mid-loop.
 
 ### Adapting Mini-Platform Code to use PWM for Full-size Platform 
