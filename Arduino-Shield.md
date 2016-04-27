@@ -1,6 +1,7 @@
 In order for the Arduino to work with the VFD, a shield had to be custom created. On the VFD, there is a series of inputs for the external control of the VFD. Below is an annotated image of the VFD with pins labeled for what they do. 
 
 ![](https://github.com/Alexanderallenbrown/MotionBase/blob/master/figures/VFD.png)
+
 IMPORTANT: for the external control of the VFD, PLC must be connected to L. Also, setting A001 and A002 on the VFD must be set to 01.
 
 
