@@ -80,7 +80,7 @@ this will return something like:
     ATTRS{urbnum}=="15"
     ATTRS{version}==" 2.00"
 
-you will notice the "serial" field near the bottom. This is what we want. Once we have an identifying piece of information for this arduino's FTDI chip, we can tell the usb system to call it something other than "/dev/ttyUSB0" every time it's plugged in. For the motion base, we will call it "/dev/MOTOR1_ARDUINO" so that we're totally clear about what this Arduino does, and which code we should upload to it.
+you will notice the "serial" field near the bottom. This is what we want. Once we have an identifying piece of information for this arduino's FTDI chip, we can tell the usb system to call it something other than "/dev/ttyUSB0" every time it's plugged in. For the motion base, we will call it "/dev/ttyUSB101" so that we're totally clear about what this Arduino does, and which code we should upload to it.
 
 now, we will edit the udev "rules" for our ubuntu operating system by typing
 
@@ -88,7 +88,7 @@ now, we will edit the udev "rules" for our ubuntu operating system by typing
 
 which creates a new rules file. Inside the rules file, we paste the following:
 
-    SUBSYSTEMS=="usb",ATTRS{SERIAL}=="DN01DTW4",NAME="MOTOR1_ARDUINO"
+    SUBSYSTEMS=="usb", ATTRS{serial}=="DN01DTW4", SYMLINK+="ttyUSB101"
 
 and save. This should allow us 
 
@@ -97,8 +97,4 @@ to reload the udev rules type
     $sudo udevadm control --reload-rules
     $sudo udevadm trigger
 
-when you plug in your device type:
-
-    $dmesg |tail
-
-and you should see your newly named device in the /dev/ folder.
+when you plug in your device you should see your newly named device in the /dev/ folder.
