@@ -47,7 +47,7 @@ this will return something like:
     ATTRS{interface}=="FT231X USB UART"
     ATTRS{supports_autosuspend}=="1"
 
-  looking at parent device '/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8.4/1-8.4.7/1-8.4.7.2':
+    looking at parent device '/devices/pci0000:00/0000:00:14.0/usb1/1-8/1-8.4/1-8.4.7/1-8.4.7.2':
     KERNELS=="1-8.4.7.2"
     SUBSYSTEMS=="usb"
     DRIVERS=="usb"
@@ -80,5 +80,5 @@ this will return something like:
     ATTRS{urbnum}=="15"
     ATTRS{version}==" 2.00"
 
-
+you will notice the "serial" field near the bottom. This is what we want. Once we have an identifying piece of information for this arduino's FTDI chip, we can tell the usb system to call it something other than "/dev/ttyUSB0" every time it's plugged in. For the motion base, we will call it "/dev/MOTOR1_ARDUINO" so that we're totally clear about what this Arduino does, and which code we should upload to it.
 
