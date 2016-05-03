@@ -88,6 +88,17 @@ now, we will edit the udev "rules" for our ubuntu operating system by typing
 
 which creates a new rules file. Inside the rules file, we paste the following:
 
-    SUBSYSTEMS=="usb",attrs{SERIAL}=="DN01DTW4",NAME=="MOTOR1_ARDUINO"
+    SUBSYSTEMS=="usb",ATTRS{SERIAL}=="DN01DTW4",NAME="MOTOR1_ARDUINO"
 
 and save. This should allow us 
+
+to reload the udev rules type
+
+    $sudo udevadm control --reload-rules
+    $sudo udevadm trigger
+
+when you plug in your device type:
+
+    $dmesg |tail
+
+and you should see your newly named device in the /dev/ folder.
