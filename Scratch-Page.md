@@ -82,3 +82,8 @@ this will return something like:
 
 you will notice the "serial" field near the bottom. This is what we want. Once we have an identifying piece of information for this arduino's FTDI chip, we can tell the usb system to call it something other than "/dev/ttyUSB0" every time it's plugged in. For the motion base, we will call it "/dev/MOTOR1_ARDUINO" so that we're totally clear about what this Arduino does, and which code we should upload to it.
 
+now, we will edit the udev "rules" for our ubuntu operating system by typing
+    $sudo nano /etc/udev/rules.d/99-local.rules
+which creates a new rules file. Inside the rules file, we paste the following:
+    SUBSYSTEMS=="usb",attrs{SERIAL}=="DN01DTW4",NAME=="MOTOR1_ARDUINO"
+and save. This should allow us 
