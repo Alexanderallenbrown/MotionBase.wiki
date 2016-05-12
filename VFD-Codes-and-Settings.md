@@ -16,3 +16,6 @@ Below, you will find a table containing the codes and settings used on the VFD f
 | F002        | Acceleration Time               | 0.01 sec       |
 | F003        | Deceleration Time               | 0.01 sec       |
 | B037        | Unlock All Options              | 0              |
+
+
+As you will notice, there are some settings for Torque boost. We found that some of our VFDs were not supplying enough power to the motors to provide the torque needed to move the platform with weight on it. These settings provide a boost in the voltage supplied to the motors at low frequencies (low motor speeds). 
