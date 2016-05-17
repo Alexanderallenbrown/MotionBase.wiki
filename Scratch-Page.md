@@ -105,10 +105,12 @@ when you plug in your device you should see your newly named device in the /dev/
 ##Getting Permission for ACM0
 
 Get to the rules folder of python:
+
     $python
     $cd /etc/udev/rules.d
 
 Set Permission for ACM0
+
     $sudo chmod 666 /dev/ttyACM0
 
 Unfortunately, you have to do this each time the arduino is plugged into the USB, but it'll work for now. In the future, it would be good to change permissions permanently so you don't have to do this each time, but this will work reliably. 
