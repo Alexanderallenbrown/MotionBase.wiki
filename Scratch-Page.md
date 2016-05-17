@@ -104,12 +104,12 @@ when you plug in your device you should see your newly named device in the /dev/
 
 ##Getting Permission for ACM0
 
-Get to the rules folder of python:
-
-    $python
+Get to the rules folder of Ubuntu's Udev daemon:
     $cd /etc/udev/rules.d
 
-Set Permission for ACM0
+Then add a udev rules file that sets permissions for ACM0
+
+Other option: Set Permission for ACM0 every time you plug in the arduino.
 
     $sudo chmod 666 /dev/ttyACM0
 
