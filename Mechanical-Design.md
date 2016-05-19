@@ -5,7 +5,7 @@
 
 For the third iteration, it was imperative that all components exist in a way that is "buildable." This means that no component can be free-floating and the dimensions of all the components must reflect the dimensions of the components that will be manufactured. 
 
-Since the last iteration, a frame was build for the gearboxes, a plate support was designed with a hole for floor-mounting capabilities, and the monitor support system was designed. Not included in this design are the pedals and steering wheel. A support structure for the steering wheel will be included in the fourth iteration, but is not a concern until the platform can be controlled by the program.
+Since the last iteration, a frame was built for the gearboxes, a plate support was designed with a hole for floor-mounting capabilities, and the monitor support system was designed. Not included in this design are the pedals and steering wheel. A support structure for the steering wheel will be included in the fourth iteration, but is not a concern until the platform can be controlled by the program.
 
 ## Second Iteration
 
