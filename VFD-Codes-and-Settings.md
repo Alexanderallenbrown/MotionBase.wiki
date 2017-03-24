@@ -16,6 +16,8 @@ Below, you will find a table containing the codes and settings used on the VFD f
 | F002        | Acceleration Time               | 0.01 sec       |
 | F003        | Deceleration Time               | 0.01 sec       |
 | B037        | Unlock All Options              | 0              |
-|B004| retry after overcurrent | 4|
+|B008| retry after overcurrent | 4|
+
+** brownlab note: F002 and F003 are currently set to ".2" for motors 3 and 5 to help with a persistent overcurrent issue. 3/24/17
 
 As you will notice, there are some settings for Torque boost. We found that some of our VFDs were not supplying enough power to the motors to provide the torque needed to move the platform with weight on it. These settings provide a boost in the voltage supplied to the motors at low frequencies (low motor speeds). 
