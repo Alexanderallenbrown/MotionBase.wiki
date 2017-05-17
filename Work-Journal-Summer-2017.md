@@ -1,0 +1,12 @@
+# Work Journal
+
+## May 17, 2017
+___
+12:00pm
+aab working.
+
+* re-soldered broken panel pot (for motor 3) and fixed some of the pins in the 9-pin connector, which were not correctly seated. 
+* mounted one switch and pot for motor 3 to panel for testing. 
+* fused basic_speeddirectioncontrol.ino with raised platform code. Now has jog mode AND open loop mode, but they are not yet controlled by switches. Called new arduino file 2017_05_17_motorcontrol.ino. Not pushed to repo yet.
+* WORKS! I think the problems we had with the encoder the other day were either due to a bad connection on the potentiometer causing noise, or the header pins connecting JF's shield to the Arduino were not actually in the sockets. These stackable headers are shit.
+* NOTE: We need to order more potentiometers.... :(
