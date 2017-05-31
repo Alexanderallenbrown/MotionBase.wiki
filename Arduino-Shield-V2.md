@@ -6,9 +6,7 @@ IMPORTANT: for the external control of the VFD, PLC must be connected to L. Also
 
 
 
-The circuit, as shown below, and linked to in 123dcircuits [here](https://123d.circuits.io/circuits/1881418-shield-for-fwd-rev-motionbase/embed#pcb), shows the PCB designed to interface between the Arduino and VFD. For the FWD and REV commands, the VFD requires between 5V and 24V to be supplied to EITHER pin 1 or pin 2. If neither pin receives the voltage or if both pins receives the voltage, it tells the VFD to stop. Unfortunately, the 5V supplied by the arduino itself was not enough to actuate a signal. It was found that a cascading transistor circuit, using the 24V supplied by the VFD does work. The 5V or GND signal from the arduino actuates the outlet of the circuit (attached to pins 1 or 2) as HIGH or LOW. 
-
-![](https://github.com/Alexanderallenbrown/MotionBase/blob/master/figures/20160426_115752.jpg)
+The circuit, JOAQUIN FILL THIS IN
 
 The Magnitude signal from the arduino is a PWM pulse, which, when tested, did not provide a smooth output frequency from the VFD. A simple RC filter was put in place to filter the PWM signal from the arduino so it behaves more like an analog signal. When tested, this filter performed well, and resulted in a smooth frequency signal coming from the VFD.
 
@@ -22,7 +20,9 @@ The Magnitude signal from the arduino is a PWM pulse, which, when tested, did no
 
 Links for these materials can be found in the Bill of Materials Digikey spreadsheet. NOTE: the transistors on this bill of materials sheet are the wrong transistors. The correct transistors are located on the Digikey_4-23 spreadsheet.
 
-Depending on how the arduino is programmed, this shield can be used for both open loop and close loop control. For open loop control, the potentiometer acts as both direction and speed control. The code for this open loop control is contained in the repository [here](https://github.com/Alexanderallenbrown/MotionBase/blob/master/MotorControl/BasicSpeedDirectionControl/BasicSpeedDirectionControl.ino)
+Panel controls used are available as a digikey cart [here](http://www.digikey.com/scripts/DkSearch/dksus.dll?Detail&itemSeq=229360831&uq=636318166111121736)
+
+Depending on how the arduino is programmed, this shield can be used for both open loop and close loop control. For open loop control, the potentiometer acts as both direction and speed control. The code for this open loop control is contained in the repository [here](http://www.digikey.com/short/3nmnfq)
 
 ###Materials###
 The following are required for each shield:
