@@ -15,10 +15,11 @@ aab working.
 ## June 5, 2017
 ___
 11:00 am
-*New wire headers installed.
-*Servo signal cables headed and installed.
-*Going to start installing remaining potentiometers and switches.
-*Emergency stop may not be the setup we'd want to keep forever. (a few loose wires stretch across the box)
-*Additional reattaching will be needed from the e-stop cables, specifically the soldering of those red wires to voltage sources (a few wires may need reattaching to various VFD's back ports)
+
+* New wire headers installed.
+* Servo signal cables headed and installed.
+* Going to start installing remaining potentiometers and switches.
+* Emergency stop may not be the setup we'd want to keep forever. (a few loose wires stretch across the box)
+* Additional reattaching will be needed from the e-stop cables, specifically the soldering of those red wires to voltage sources (a few wires may need reattaching to various VFD's back ports)
 
 ___
