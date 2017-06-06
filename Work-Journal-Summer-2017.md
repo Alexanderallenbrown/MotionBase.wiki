@@ -23,3 +23,21 @@ ___
 * Additional reattaching will be needed from the e-stop cables, specifically the soldering of those red wires to voltage sources (a few wires may need reattaching to various VFD's back ports)
 
 ___
+
+## June 6, 2017
+
+___
+3pm (after sam left)
+
+JF and AB working:
+
+Testing wiring on new panel:
+
+All motors passed VFD cutoff switch test. All arduinos programmed with June 6 arduino code.
+
+* M6 all jog mode functions tested and passed
+* M5 direction and/or zero position wrong? 
+* M4 all jog mode functions tested and passed
+* M3 all jog mode functions tested and passed. THIS MOTOR IS WAY FASTER THAN OTHERS. Copy settings for others?
+* M2 all jog mode functions tested and passed.
+* M1 all jog mode functions tested and passed.
