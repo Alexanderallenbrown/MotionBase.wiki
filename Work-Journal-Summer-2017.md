@@ -41,3 +41,14 @@ All motors passed VFD cutoff switch test. All arduinos programmed with June 6 ar
 * M3 all jog mode functions tested and passed. THIS MOTOR IS WAY FASTER THAN OTHERS. Copy settings for others?
 * M2 all jog mode functions tested and passed.
 * M1 all jog mode functions tested and passed.
+
+
+## June 8, 2017
+___
+9:00 am
+
+* Paths to Remember:
+* Blender Simulation: /brownlab/motionbase/OSVR-Blender/Examples/flat_straight_road_two_lanes_2.blend
+* To start VR headset: sudo osvr_server osvr_server_config.VideoBasedHMDTrackerAllParams.sample.json 
+* Path to open input thread: /brownlab/motionbase/mini_platform/python/speed_dreams_platform_threads.py
+* Python File run in blender to output to thread: /brownlab/motionbase/OSVR-Blender/Examples/pythonmotionbase.py
