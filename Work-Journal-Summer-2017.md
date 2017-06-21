@@ -55,7 +55,7 @@ ___
 
 ## June 15, 2017
 ___
-10:00 am
+8:00 am
 
 * USB of Deer information put onto main computer
 * Deer inserted into straight road, can be controlled by arrow keys
