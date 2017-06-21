@@ -58,6 +58,8 @@ ___
 8:00 am
 
 * USB of Deer information put onto main computer
+* Stored in:
+* /brownlab/motionbase/OSVR-Blender/deer_evasion
 * Deer inserted into straight road, can be controlled by arrow keys
 * Armature and model attached
 
