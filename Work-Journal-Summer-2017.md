@@ -52,3 +52,20 @@ ___
 * To start VR headset: sudo osvr_server osvr_server_config.VideoBasedHMDTrackerAllParams.sample.json 
 * Path to open input thread: /brownlab/motionbase/mini_platform/python/speed_dreams_platform_threads.py
 * Python File run in blender to output to thread: /brownlab/motionbase/OSVR-Blender/Examples/pythonmotionbase.py
+
+## June 15, 2017
+___
+10:00 am
+
+* USB of Deer information put onto main computer
+* Deer inserted into straight road, can be controlled by arrow keys
+* Armature and model attached
+
+## June 21, 2017
+___
+10:00 am
+
+* Tasks for today:
+* Skin Deer in Straight Road
+* Train PoleCart.py
+* Determine Quick Way to Run many trials
