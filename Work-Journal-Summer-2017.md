@@ -71,3 +71,16 @@ ___
 * Skin Deer in Straight Road
 * Train PoleCart.py
 * Determine Quick Way to Run many trials
+
+## June 21, 2017
+___
+10:00 am
+
+* Straight track can now loop indefinitely
+* At every replacing to the beginning of the track, a deer will spawn in a new portion of the track
+* Deer randomly placed at any distance, and 50/50% chance on each side of the road
+* When the car approaches the deer close enough, the deer will begin moving across the road at constant speed.
+
+Next Steps:
+* Manage some recording of data
+* The actual determination of better movement. This constant velocity cross is just a place holder.
