@@ -72,7 +72,7 @@ ___
 * Train PoleCart.py
 * Determine Quick Way to Run many trials
 
-## June 21, 2017
+## June 26, 2017
 ___
 10:00 am
 
