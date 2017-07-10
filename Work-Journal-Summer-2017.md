@@ -86,7 +86,7 @@ Next Steps:
 * The actual determination of better movement. This constant velocity cross is just a place holder.
 
 ____
-July 10, 2017
+## July 10, 2017
 
 **AAB**
 
@@ -95,3 +95,7 @@ July 10, 2017
 * Sam goals for monday
    * Autonomous car for testing
    * rest of deer params implemented (cone $\sigma$, deer max speed, deer first order response)
+
+**SLC**
+
+* Autonomous Model Done, seeks the center of the road
