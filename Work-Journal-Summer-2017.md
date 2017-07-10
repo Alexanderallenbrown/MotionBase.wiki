@@ -84,3 +84,9 @@ ___
 Next Steps:
 * Manage some recording of data
 * The actual determination of better movement. This constant velocity cross is just a place holder.
+
+____
+July 10, 2017
+AAB
+* http://workbench.lafayette.edu/~brownaa/tire_animation.html see this for how the Pacejka works.
+* here is the Pacejka tire model in javascript: https://gist.github.com/Alexanderallenbrown/ad93dd59fd72ad1b45dab7d1dad857a5
