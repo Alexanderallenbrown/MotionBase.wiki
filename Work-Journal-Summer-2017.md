@@ -87,6 +87,11 @@ Next Steps:
 
 ____
 July 10, 2017
-AAB
+
+**AAB**
+
 * http://workbench.lafayette.edu/~brownaa/tire_animation.html see this for how the Pacejka works.
 * here is the Pacejka tire model in javascript: https://gist.github.com/Alexanderallenbrown/ad93dd59fd72ad1b45dab7d1dad857a5
+* Sam goals for monday
+   * Autonomous car for testing
+   * rest of deer params implemented (cone $\sigma$, deer max speed, deer first order response)
