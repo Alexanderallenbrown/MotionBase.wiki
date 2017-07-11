@@ -99,3 +99,15 @@ ____
 **SLC**
 
 * Autonomous Model Done, seeks the center of the road
+
+
+## July 11, 2017
+
+* Remainder of deer variables implemented
+
+*Future Stuff:
+- Cap limits of turning distribution
+- Force FeedBack on Wheel
+- Stationary Deer in addition to moving ones
+- Output deer information to many separate files
+- Figure out motion base stuff
