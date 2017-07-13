@@ -115,5 +115,7 @@ ____
 ## July 13, 2017
 
 * Fixed the force feedback (event3 selected, instead of event11)
+Now Force FeedBack is related to slip angle in car(object of type DugoffBicycleModel)
+In DugWrap, every instance, alpha_f(slip angle) is taken from car, and if less than 3 degrees, force feedback is at max(100). Greater than 3, force feedback decreases to 20 at 9 degrees.
 * Future Tasks:
 --Tie autonomous driving to buttons on the steering wheel
