@@ -111,3 +111,9 @@ ____
 - Stationary Deer in addition to moving ones
 - Output deer information to many separate files
 - Figure out motion base stuff
+
+## July 13, 2017
+
+* Fixed the force feedback (event3 selected, instead of event11)
+* Future Tasks:
+--Tie autonomous driving to buttons on the steering wheel
