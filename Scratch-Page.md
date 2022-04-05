@@ -26,7 +26,7 @@ This is a "holding tank" for links, thoughts, etc. that are not fully formed.
 
 by: AAB
 
-The platform design consists of 7 arduinos... one which acts as a "master," and 6 other "slave" arduinos that run the low-level motor control algorithm. When programming or modifying the platform, this is a lot of USB ports to keep track of. On a Linux system, it is possible to write "udev rules" for the operating system that result in each Arduino's serial port to be called by its name. We write these by finding the serial number of each arduino's FTDI usb-to-serial chip.
+The platform design consists of 7 arduinos... one which acts as a "coordinator," and 6 other "motor" arduinos that run the low-level motor control algorithm. When programming or modifying the platform, this is a lot of USB ports to keep track of. On a Linux system, it is possible to write "udev rules" for the operating system that result in each Arduino's serial port to be called by its name. We write these by finding the serial number of each arduino's FTDI usb-to-serial chip.
 
 First, to find the serial number of a particular serial port USB0, type this into a terminal.
 
